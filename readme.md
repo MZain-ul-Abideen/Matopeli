@@ -6,7 +6,6 @@ Matopeli is an experimental arcade game focused on low-level graphics programmin
 
 Instead of relying on GPU rendering or a high-level game framework, Matopeli uses a custom CPU-side framebuffer to draw game graphics pixel by pixel. SDL3 handles window management, input, audio integration and presenting the finished framebuffer through its software renderer.
 
-![alt text](image-1.png)
 
 ## ✨ Features
 
@@ -26,7 +25,7 @@ Instead of relying on GPU rendering or a high-level game framework, Matopeli use
 
 ## 🎮 Screenshots
 
-*Screenshots coming soon.*
+<p align="center"><img src="image-1.png" alt="Matopeli gameplay"></p>
 
 ## 🛠️ Technology Stack
 
@@ -120,8 +119,6 @@ The final framebuffer is uploaded to an SDL streaming texture and presented usin
 | R | Restart |
 | ESC | Exit / Return to menu |
 
-*Controls may vary slightly depending on the current game state.*
-
 ## 📦 Requirements
 
 - Linux (developed on Ubuntu 24.04).
@@ -190,11 +187,3 @@ Matopeli is also a practical exploration of fundamental game-development concept
 - Particle systems and procedural effects.
 - CRT-inspired image processing.
 - Persistent game data.
-
-## 🗺️ Development Roadmap
-
-- [x] Core Snake gameplay.
-- [x] Game states and arcade-style interface.
-- [x] Smooth movement interpolation.
-- [x] Particle effects and persistent high scores.
-- [x
