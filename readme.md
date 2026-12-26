@@ -6,7 +6,7 @@ Matopeli is an experimental arcade game focused on low-level graphics programmin
 
 Instead of relying on GPU rendering or a high-level game framework, Matopeli uses a custom CPU-side framebuffer to draw game graphics pixel by pixel. SDL3 handles window management, input, audio integration and presenting the finished framebuffer through its software renderer.
 
-![alt text](image.png)
+![alt text](image-1.png)
 
 ## ✨ Features
 
